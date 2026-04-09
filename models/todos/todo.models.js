@@ -1,4 +1,4 @@
-import mongoose from 'mongoose';
+import mongoose from "mongoose";
 
 const todoSchema = new mongoose.Schema(
   {
@@ -12,16 +12,16 @@ const todoSchema = new mongoose.Schema(
     },
     createdBy: {
       type: mongoose.Schema.Types.ObjectId,
-      ref: 'User',
+      ref: "User",
     },
     subTodos: [
       {
         type: mongoose.Schema.Types.ObjectId,
-        ref: 'SubTodo',
+        ref: "SubTodo",
       },
     ],
   },
   { timestamps: true }
 );
 
-export const Todo = mongoose.model('Todo', todoSchema);
+export const Todo = mongoose.model("Todo", todoSchema);
